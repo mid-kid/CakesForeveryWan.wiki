@@ -1,6 +1,6 @@
 ![](https://orig11.deviantart.net/94bf/f/2015/173/a/4/untitled_drawing_by_loenabelle-d8ybmrs.png)
 
-CakesFW is a Custom firmware made by @mid-kid and @b1l1s.
+CakesFW is a 3DS Custom Firmware made by [mid-kid](https://github.com/mid-kid) and [b1l1s](https://github.com/b1l1s).
 
 **Features right now:**
 * SPIDER 4.x-9.2, MSET 4.x and 6.x and Ninjhax 1/2 (up to firmware 9.2) support for old 3ds/xl/2ds.

@@ -20,6 +20,6 @@ Boot into the Homebrew Launcher with the entrypoint of your choice, and simply s
 ## Step 3: Setup the CFW
 Now you see the Cakes menu, now you can do the following things;
 * `Boot CFW` Select this to boot into the CFW.
-* `Select Patches` Here you can enable/disable all the installed .cake patches. [More info]()
+* `Select Patches` Here you can enable/disable all the installed .cake patches. [More info](https://github.com/mid-kid/CakesForeveryWan/wiki/The-.cake-patches)
 * `More options...` Here you can toggle some simple options like autobooting and select what Emunand you like to boot.
 * `Version info` This is nothing special, it just tells you what version of CakesFW you are using and your NATIVE_FIRM verison.

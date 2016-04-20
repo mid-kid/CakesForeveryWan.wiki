@@ -1,4 +1,4 @@
-CakesFW uses special kinds of Firmpatches called `.cakes`, they must all be located in the `/cakes/patches`.
+CakesFW uses special kinds of Firmpatches called `.cakes`, they must all be located in the `/cakes/patches` folder.
 
 ## Built-in patches
 **Load 7.x NCCH crypto key:** Loads the 7.x crypto key, only needed if your firmware is lower than 7.0.

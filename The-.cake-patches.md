@@ -15,3 +15,7 @@ CakesFW uses special kinds of Firmpatches called `.cakes`, they must all be loca
 **[3DS_injector](https://github.com/dankzegriefer/3ds_injector)** by dankzegriefer
 ***
 **[icing](https://github.com/Wolfvak/icing)** by Wolfvak
+***
+**GBA signature and boot logo patches** for [O3DS](https://gbatemp.net/threads/release-cakesfw.391200/page-145#post-6229995) or [N3DS](https://gbatemp.net/threads/release-cakesfw.391200/page-145#post-6232145) by mid-kid
+***
+**[[DSi signature and DS whitelist patches]](https://gbatemp.net/threads/release-cakesfw.391200/page-147#post-6235438)** by mid-kid

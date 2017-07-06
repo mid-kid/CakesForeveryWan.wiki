@@ -14,8 +14,8 @@ It also decrypts its firmware files on-the-fly, which means no illegal file down
 Requirements
 
  - CakesFW requires either a 9.2 3DS + The Homebrew Launcher or one that has [arm9loaderhax](https://github.com/delebile/arm9loaderhax). If you're interested in installing it, check out [Plailect's guide](https://github.com/Plailect/Guide/wiki).
-
- - Supports both new 3DS as well as regular 3DS / 2DS (XL vs non-XL doesn't make a difference).
+Or use the new exploit boot9strap follow https://3ds.guide to install it(keep in mind Cakesfw using boot9strap only supports n3ds at the moment.)
+ - Supports both new 3DS as well as regular 3DS / 2DS (XL vs non-XL doesn't make a difference.(this is for other exploits that aren't boot9strap/sighax)
 
  - You need the correct firmware files for your model, which can be found [here](https://github.com/mid-kid/CakesForeveryWan/blob/master/firmurls), as well as the cetk file. Just drop it in the '/cakes' directory in your SD card.
 

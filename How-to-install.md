@@ -6,7 +6,7 @@ In order to make CakesFW work you need the following files:
 ***
 
 ## Step 1: Setup your SD card
-Copy all the files from the cakes.zip file into the root of the SD card. Next place the `slot0x11key96.bin` and `slot0x05KeyY.bin` into the root of the SD card, the `firmware.bin` and `cetk` files in the cakes folder and remove all the .here files.
+Copy all the files from the cakes.zip file into the root of the SD card. Next place the `firmware.bin` and `cetk` files in the cakes folder and remove all the .here files.
 
 ## Step 2: Launch CakesFW
 The most common way to launch a CFW is with the [Homebrew Launcher](http://smealum.github.io/3ds/). (However you can use other exploids like MSET or A9LH too.)

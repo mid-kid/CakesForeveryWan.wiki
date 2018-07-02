@@ -1,7 +1,7 @@
 In order to make CakesFW work you need the following files:
 * [The latest version of Cakes](https://github.com/mid-kid/CakesForeveryWan/releases)
-* [firmware.bin and cetk for Old3DS](https://raw.githubusercontent.com/mid-kid/CakesForeveryWan/138/firmurl) (Rename the `00000050` file into `firmware.bin`)
-* [firmware.bin and cetk for New3DS](https://raw.githubusercontent.com/mid-kid/CakesForeveryWan/138/firmurln3ds) (Rename the `0000001F` file into `firmware.bin`)
+* [firmware.bin and cetk for Old3DS](https://raw.githubusercontent.com/mid-kid/CakesForeveryWan/master/firmurls) (Rename the `00000050` file into `firmware.bin`)
+* [firmware.bin and cetk for New3DS](https://raw.githubusercontent.com/mid-kid/CakesForeveryWan/master/firmurls) (Rename the `0000001F` file into `firmware.bin`)
 * [firmkey.bin for Old3DS](https://mega.nz/#!htlGzArZ!AianutIfa4K-WtGfrVZNjDSCL_LaykJwGD20aMxDXtc)
 * [firmkey.bin for New3DS](https://mega.nz/#!VtdAlB7C!w5aZdVoDjaSYSJao0u9a-La6CoY2mWzjLVFzRvT8MmA)
 * [slot0x05KeyY.bin](https://mega.nz/#!E9VDBApA!QJandFwHWGSGM6SRRwlUodL63ynKrYY9rJp98YXy6Ss)
